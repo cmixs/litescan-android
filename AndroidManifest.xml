@@ -1,0 +1,15 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="tw.litescan.pocket" android:versionCode="8" android:versionName="1.4.1">
+ <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="36"/>
+ <uses-permission android:name="android.permission.CAMERA"/>
+ <uses-feature android:name="android.hardware.camera" android:required="false"/>
+ <uses-feature android:name="android.hardware.camera.autofocus" android:required="false"/>
+ <application android:enableOnBackInvokedCallback="false" android:theme="@android:style/Theme.Material.NoActionBar" android:allowBackup="false" android:label="輕掃" android:icon="@drawable/mark">
+  <activity android:name=".Scan" android:exported="true" android:screenOrientation="portrait">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+  </activity>
+  <service android:name=".ScanTile" android:exported="true" android:label="輕掃"
+      android:icon="@drawable/tile" android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+   <intent-filter><action android:name="android.service.quicksettings.action.QS_TILE"/></intent-filter>
+  </service>
+ </application>
+</manifest>
