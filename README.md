@@ -5,6 +5,8 @@
 輕量 Android 離線掃碼器。支援相機、相簿與快捷面板，無廣告、不保存掃描紀錄。
 
 **1.4.1** · Android 8.0+ · 目標 API 36 · [隱私權政策](PRIVACY.md)
+[下載已簽署的 APK（約 69 KiB）](https://github.com/cmixs/litescan-android/raw/refs/heads/main/dist/LiteScan-1.4.1.apk) · [SHA-256 校驗碼](dist/SHA256SUMS)
+
 
 支援 QR Code、Data Matrix、EAN-13、EAN-8、UPC-A、UPC-E、Code 39、Code 128 與 ITF。可從右上角「＋ 快捷面板」加入圖塊。Android 12 以下可在系統快捷面板的編輯模式加入。點選 ⓘ 即可離線查看隱私權政策。
 
